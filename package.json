@@ -17,7 +17,7 @@
     "@playwright/test": "1.63.0",
     "esbuild": "0.28.2",
     "prettier": "3.9.9",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "dependencies": {
     "encoding-japanese": "2.3.0"
